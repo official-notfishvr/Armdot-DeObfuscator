@@ -17,6 +17,12 @@ A deobfuscator for ArmDot-protected .NET assemblies.
 - Helper inlining
 - Artifact cleanup
 
+## Before and After
+
+| Before                                    | After                                    |
+| ----------------------------------------- | ---------------------------------------- |
+| ![Before](assets/image-1798793175043.png) | ![After](assets/image-1798793196584.png) |
+
 ## Credits
 
 Built with [dnlib](https://github.com/0xd4d/dnlib).
