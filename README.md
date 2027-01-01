@@ -1,20 +1,22 @@
-# Fish DeObfuscator
+# Fishy Deobfuscator
 
-A deobfuscator for **ArmDot-protected .NET assemblies**
+A deobfuscator for ArmDot-protected .NET assemblies.
 
----
+## ArmDot compatibility
+
+- For **ArmDot 2026.x+**, use the newest releases.
+- For ArmDot versions **under 2026.x**, use [V1](https://github.com/official-notfishvr/Armdot-DeObfuscator/releases/tag/V1).
 
 ## Features
 
-| Module | Status | Description |
-|--------|--------|-------------|
-| **String** | ✅ Working | Decrypts hidden strings |
-| **Calli** | ✅ Working | Fixes indirect calls |
-| **Control Flow** | ✅ Working | Unscrambles code flow |
-| **Virtualization** | ✅ Working | Removes VM protection for VM Calli (~90%) |
-
----
+- Calli deobfuscation
+- Control-flow cleanup
+- VM virtualization recovery
+- String decryption
+- Demo-limit removal
+- Helper inlining
+- Artifact cleanup
 
 ## Credits
 
-Built with [dnlib](https://github.com/0xd4d/dnlib)
+Built with [dnlib](https://github.com/0xd4d/dnlib).

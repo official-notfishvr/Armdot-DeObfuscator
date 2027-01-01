@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="src/Fishy Deobfuscator.UI/Fishy Deobfuscator.UI.csproj" />
+    <Project Path="src/Fishy.Core/Fishy.Core.csproj" />
+</Solution>
